@@ -1,0 +1,12 @@
+[project]
+name = "mlx-server"
+version = "0.1.0"
+description = "MLX model server for local inference benchmarking"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "vllm-mlx",
+]
+
+[tool.uv.sources]
+vllm-mlx = { git = "https://github.com/waybarrios/vllm-mlx.git" }
