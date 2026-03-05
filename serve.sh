@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-MODEL="${MLX_MODEL:-mlx-community/Qwen3.5-27B-mxfp8}"
+MODEL="${MLX_MODEL:-mlx-community/Qwen3.5-27B-6bit}"
 PORT="${MLX_PORT:-8082}"
 
 echo "Serving ${MODEL} on port ${PORT}"
